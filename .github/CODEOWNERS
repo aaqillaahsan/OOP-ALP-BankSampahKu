@@ -1,0 +1,6 @@
+# CODEOWNERS
+# This file defines who owns what parts of the repository.
+
+* @aaqillaahsan
+
+/.github/CODEOWNERS @aaqillaahsan
